@@ -1,6 +1,6 @@
 # Welcome to Huy Nguyen's Blog 👋
 
-Hi there! I'm Huy, a Senior Flutter Developer and former Flutter SDK contributor who enjoys sharing knowledge with the community.
+Hi there! I'm Huy, a Senior Mobile Developer and former Flutter SDK contributor who enjoys sharing knowledge with the community.
 
 <div class="status-callout" role="status" aria-label="Current availability">
   <span class="status-callout__label">Current status</span>

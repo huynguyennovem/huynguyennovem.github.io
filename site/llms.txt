@@ -1,11 +1,11 @@
 # Huy Nguyen
 
-> Huy Nguyen is a Senior Flutter Developer and former Flutter SDK contributor focused on accessibility, Material Design, and community knowledge sharing. This is his personal site at huynq.dev — technical writing, talks, open-source projects, and past Flutter framework contributions.
+> Huy Nguyen is a Senior Mobile Developer and former Flutter SDK contributor focused on accessibility, Material Design, and community knowledge sharing. This is his personal site at huynq.dev — technical writing, talks, open-source projects, and past Flutter framework contributions.
 
 Personal website of Huy Nguyen (GitHub: [@huycozy](https://github.com/huycozy) for past Flutter contributions, [@huynguyennovem](https://github.com/huynguyennovem) for projects). Content covers Flutter framework internals, engine compilation, iOS/desktop integration, publishing, and open-source contribution workflows.
 
 Key facts:
-- Senior Flutter Developer
+- Senior Mobile Developer
 - Former Flutter framework contributor (Material widgets, accessibility/semantics)
 - Experience as an open-source engineer at Codemagic on Flutter issue triage and fixes
 - Speaker at GDG DevFest Hanoi and community events
