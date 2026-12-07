@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "siteInfo": {
     "name": "Huy Nguyen Blog",
-    "description": "Personal site of Huy Nguyen, an open-source engineer focused on Flutter, accessibility, Material Design, and community knowledge sharing. Covers Flutter framework internals, engine compilation, iOS/desktop integration, publishing, and open-source contribution workflows.",
+    "description": "Personal site of Huy Nguyen, a Senior Flutter Developer and former Flutter SDK contributor focused on accessibility, Material Design, and community knowledge sharing. Covers Flutter framework internals, engine compilation, iOS/desktop integration, publishing, and open-source contribution workflows.",
     "logoUrl": "https://huynq.dev/img/huy-social.jpg",
     "primaryUrl": "https://huynq.dev"
   },

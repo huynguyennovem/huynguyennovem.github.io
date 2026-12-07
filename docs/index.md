@@ -1,10 +1,10 @@
 # Welcome to Huy Nguyen's Blog 👋
 
-Hi there! I'm Huy, an open-source engineer passionate about contributing to the Flutter ecosystem and sharing knowledge with the community.
+Hi there! I'm Huy, a Senior Flutter Developer and former Flutter SDK contributor who enjoys sharing knowledge with the community.
 
 <div class="status-callout" role="status" aria-label="Current availability">
   <span class="status-callout__label">Current status</span>
-  <p class="status-callout__text"><strong>Open to new opportunities</strong> in Flutter and mobile engineering, especially remote roles where open-source work, building SDKs, or thoughtful product development are part of the culture.</p>
+  <p class="status-callout__text"><strong>Open to new opportunities</strong> in Flutter and mobile engineering, especially remote roles where open-source work, building SDKs, or building products end-to-end with AI features and AI-assisted development workflows are part of the culture.</p>
 </div>
 
 ## 📝 Highlighted Posts
@@ -24,7 +24,7 @@ Hi there! I'm Huy, an open-source engineer passionate about contributing to the 
 
 ## What I Do
 
-- 🔧 **Flutter Framework Contributor** - Used to work on issue-fixing and improvements for the Flutter framework Material widgets
+- 🔧 **Former Flutter Framework Contributor** - Worked on issue-fixing and improvements for the Flutter framework Material widgets
 - 📝 **Technical Writer** - Sharing insights about Flutter development, hacks, and tutorials
 - 🎤 **Community Speaker** - Presenting at tech events
 - 💻 **Open Source Developer** - Building and maintaining Flutter packages and projects

@@ -1,6 +1,6 @@
 site_url: https://huynq.dev
 site_name: Huy Nguyen Blog
-site_description: Huy Nguyen is an open-source engineer focused on Flutter, accessibility, Material Design, and community knowledge sharing.
+site_description: Huy Nguyen is a Senior Flutter Developer and former Flutter SDK contributor focused on accessibility, Material Design, and community knowledge sharing.
 site_author: Huy Nguyen
 hooks:
   - hooks.py
