@@ -5,6 +5,7 @@
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2980b9" />
     {%- set description = config.site_description if page and page.is_homepage else (page.meta.seoDescription if page else none) %}
     {%- if description %}<meta name="description" content="{{ description|e }}" />{%- endif %}
     {%- if config.site_author %}<meta name="author" content="{{ config.site_author }}" />{%- endif %}
