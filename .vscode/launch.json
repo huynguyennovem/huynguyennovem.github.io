@@ -7,13 +7,6 @@
       "request": "launch",
       "command": "mkdocs serve",
       "cwd": "${workspaceFolder}"
-    },
-    {
-      "name": "Deploy web",
-      "type": "node-terminal",
-      "request": "launch",
-      "command": "mkdocs build && mkdocs gh-deploy",
-      "cwd": "${workspaceFolder}"
     }
   ]
 }
