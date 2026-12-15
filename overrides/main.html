@@ -4,7 +4,7 @@
 {{ super() }}
 {% if page and page.is_homepage %}
 <meta property="og:type" content="website" />
-<meta property="og:title" content="{{ config.site_name }}" />
+<meta property="og:title" content="{{ (config.extra.home_title or config.site_name)|e }}" />
 <meta property="og:site_name" content="{{ config.site_name }}" />
 <meta property="og:description" content="{{ config.site_description }}" />
 <meta property="og:url" content="{{ config.site_url }}" />
@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="{{ config.extra.social_image_height }}" />
 <meta property="og:image:alt" content="Portrait of Huy Nguyen" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="{{ config.site_name }}" />
+<meta name="twitter:title" content="{{ (config.extra.home_title or config.site_name)|e }}" />
 <meta name="twitter:description" content="{{ config.site_description }}" />
 <meta name="twitter:image" content="{{ config.extra.social_image }}" />
 <meta name="twitter:image:alt" content="Portrait of Huy Nguyen" />
