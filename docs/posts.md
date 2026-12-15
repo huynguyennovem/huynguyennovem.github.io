@@ -38,7 +38,7 @@ If your Flutter app crashes after camera/media handoff only in App Store review,
 
 ---
 
-## [Publishing your Flutter iOS app to the App Store with ASC CLI](posts/publishing-your-flutter-ios-app-to-the-app-store-with-asc-cli.md)
+## [Publish a Flutter iOS App with ASC CLI](posts/publishing-your-flutter-ios-app-to-the-app-store-with-asc-cli.md)
 
 *April 16, 2026*
  · `flutter` `ios` `appstore` `cli` `publishing`

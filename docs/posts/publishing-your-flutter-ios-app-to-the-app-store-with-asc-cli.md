@@ -1,6 +1,7 @@
 ---
-title: "Publishing your Flutter iOS app to the App Store with ASC CLI"
-seoTitle: "Publishing your Flutter iOS app to the App Store with ASC CLI"
+title: "Publish a Flutter iOS App with ASC CLI"
+seoTitle: "Publish a Flutter iOS App with ASC CLI"
+seoDescription: "Guide to publishing a Flutter iOS app to App Store Connect with the ASC CLI: build the IPA, install asc, find your app ID and upload from the terminal."
 datePublished: Thu Apr 16 2026 00:00:00 GMT+0000 (Coordinated Universal Time)
 slug: publishing-your-flutter-ios-app-to-the-app-store-with-asc-cli
 tags: flutter, ios, appstore, cli, publishing
@@ -53,6 +54,12 @@ You should see a new version created automatically and attached to the uploaded 
 Then fill in **What's New** and submit for review:
 
 ![Fill in What's New before submitting](../img/posts/what%20news.png)
+
+## FAQ
+
+### How do I automate uploading a signed iOS build to the App Store from CI?
+
+Run the same two commands on your CI runner: `flutter build ipa` produces the signed IPA (the runner needs your distribution certificate and provisioning profile installed), then `asc publish appstore --app <app-id> --ipa build/ios/ipa/<app-name>.ipa` uploads it to App Store Connect. Because ASC CLI is non-interactive, authenticate it with an App Store Connect API key stored as CI secrets instead of your Apple ID. After that, every push to your release branch can upload a new build, and you only open App Store Connect to fill in What's New and submit for review.
 
 ## Built from real experience: CompactKit
 
