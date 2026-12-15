@@ -17,7 +17,7 @@
   {%- endblock %}
 
   {%- block htmltitle %}
-    <title>{% if page and page.title and not page.is_homepage %}{{ page.title }} - {% endif %}{{ config.site_name }}</title>
+    <title>{% if page and page.is_homepage and config.extra.home_title %}{{ config.extra.home_title|e }}{% elif page and page.title and not page.is_homepage %}{{ page.title }} - {{ config.site_name }}{% else %}{{ config.site_name }}{% endif %}</title>
   {%- endblock %}
 
   {%- block styles %}

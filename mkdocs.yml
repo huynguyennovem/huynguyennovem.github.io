@@ -35,6 +35,7 @@ extra:
   social_image_type: image/jpeg
   social_image_width: "1200"
   social_image_height: "627"
+  home_title: "Huy Nguyen | Flutter & Mobile Dev Blog, Talks, Open Source"
   analytics:
     provider: google
     property: G-RJT4VPTE10
