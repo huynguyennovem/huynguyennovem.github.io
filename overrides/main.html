@@ -19,6 +19,35 @@
 <meta name="twitter:description" content="{{ config.site_description }}" />
 <meta name="twitter:image" content="{{ config.extra.social_image }}" />
 <meta name="twitter:image:alt" content="Portrait of Huy Nguyen" />
+{%- set home_url = config.site_url.rstrip('/') ~ '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": {{ (home_url ~ '#website')|tojson }},
+      "url": {{ home_url|tojson }},
+      "name": {{ config.site_name|tojson }},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": {{ (home_url ~ '#person')|tojson }},
+      "name": "Huy Nguyen",
+      "url": {{ home_url|tojson }},
+      "jobTitle": "Senior Mobile Developer",
+      "image": {{ config.extra.social_image|tojson }},
+      "sameAs": [
+        "https://github.com/huycozy",
+        "https://github.com/huynguyennovem",
+        "https://twitter.com/huynguyentw",
+        "https://www.linkedin.com/in/huynguyennovem/"
+      ]
+    }
+  ]
+}
+</script>
 {% endif %}
 {#- Load Google Analytics only after first user interaction to keep lab/LCP clean #}
 <script>
