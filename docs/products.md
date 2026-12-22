@@ -1,5 +1,5 @@
 ---
-seoDescription: "Indie apps and tools designed, built, and shipped by Huy Nguyen: NetShare, CompactKit, AdGauge, MacHub, Postfold, and the NitSearch Chrome extension, plus more free apps and games on HugeTree."
+seoDescription: "Indie apps and tools designed, built, and shipped by Huy Nguyen: NetShare, CompactKit, AdGauge, and Postfold."
 ---
 
 # Indie Products
@@ -65,43 +65,6 @@ Your AdMob revenue, live on your phone. Earnings, apps, and ad units without ope
 
 </article>
 
-<article class="project-card project--machub" markdown>
-
-<a class="project-card__preview" href="machub/" tabindex="-1" aria-hidden="true"><img src="../img/products/machub-landing.webp" alt="" width="1200" height="750" decoding="async"></a>
-
-## <img class="project-card__icon" src="../img/products/machub-icon.webp" alt="" width="40" height="40"> [MacHub](products/machub.md)
-
-14 developer tools in one Mac app: device logs, APK and AAB analysis, payload decoding, diffs, OCR, and git.
-
-<ul class="project-tags" aria-label="Platform and pricing">
-<li>macOS</li>
-<li>Apple Silicon & Intel</li>
-<li>Free</li>
-<li>No account</li>
-</ul>
-
-<p class="project-actions" markdown="span">[Explore MacHub](products/machub.md) [machub.space](https://machub.space/)</p>
-
-</article>
-
-<article class="project-card project--nitsearch" markdown>
-
-<a class="project-card__preview" href="nitsearch/" tabindex="-1" aria-hidden="true"><img src="../img/products/nitsearch-card.webp" alt="" width="440" height="280" decoding="async"></a>
-
-## <img class="project-card__icon" src="../img/products/nitsearch-icon.webp" alt="" width="40" height="40"> [NitSearch](products/nitsearch.md)
-
-Find in page, the VS Code way: highlight all matches, match case, whole word, a results list, and search history.
-
-<ul class="project-tags" aria-label="Platform and privacy">
-<li>Chrome extension</li>
-<li>Free</li>
-<li>No data collected</li>
-</ul>
-
-<p class="project-actions" markdown="span">[Explore NitSearch](products/nitsearch.md) [Chrome Web Store](https://chromewebstore.google.com/detail/nitsearch/edipjijflaedhppheghdneaffbaeipdj)</p>
-
-</article>
-
 <article class="project-card project--postfold" markdown>
 
 <a class="project-card__preview" href="postfold/" tabindex="-1" aria-hidden="true"><img src="../img/products/postfold-landing.webp" alt="" width="1200" height="750" decoding="async"></a>
@@ -122,15 +85,5 @@ Save posts from X into your own folders, with custom titles, notes, sorting, and
 </article>
 
 </section>
-
-<aside class="store-callout project--hugetree" markdown>
-
-<h2 id="hugetree" data-toc-label="HugeTree" markdown="span">More apps and games on HugeTree</h2>
-
-HugeTree is my store of free apps and games, from handy tools like QR Scanner and Video To Photo to casual puzzle games such as Pixel Dunes and Block Puzzle Brick 1010.
-
-<p class="project-actions" markdown="span">[Visit hugetree.store](https://hugetree.store/) [Apps](https://hugetree.store/apps) [Games](https://hugetree.store/games)</p>
-
-</aside>
 
 Curious how these get shipped? I wrote about [publishing a landing page with a custom domain for your product](posts/publish-a-landing-page-with-a-custom-domain-for-your-product.md). Looking for libraries instead of apps? See my open-source [Flutter packages](packages.md).

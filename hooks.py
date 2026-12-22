@@ -10,9 +10,11 @@ from pathlib import Path
 
 FONT_FACE_RE = re.compile(r"@font-face\{.*?\}", re.DOTALL)
 
-# Moved pages: old path -> new path (both relative to the site root).
+# Moved or removed pages: old path -> new path (both relative to the site root).
 REDIRECTS = {
     "projects_packages/": "products/",
+    "products/machub/": "products/",
+    "products/nitsearch/": "products/",
 }
 
 REDIRECT_HTML = """<!doctype html>

@@ -59,27 +59,6 @@ Read-only access
 
 [Explore AdGauge](products/adgauge.md) [admob-dashboard.site](https://admob-dashboard.site/)
 
-##  [MacHub](products/machub.md)
-
-14 developer tools in one Mac app: device logs, APK and AAB analysis, payload decoding, diffs, OCR, and git.
-
-macOS
-Apple Silicon & Intel
-Free
-No account
-
-[Explore MacHub](products/machub.md) [machub.space](https://machub.space/)
-
-##  [NitSearch](products/nitsearch.md)
-
-Find in page, the VS Code way: highlight all matches, match case, whole word, a results list, and search history.
-
-Chrome extension
-Free
-No data collected
-
-[Explore NitSearch](products/nitsearch.md) [Chrome Web Store](https://chromewebstore.google.com/detail/nitsearch/edipjijflaedhppheghdneaffbaeipdj)
-
 ##  [Postfold](products/postfold.md)
 
 Save posts from X into your own folders, with custom titles, notes, sorting, and search. No login, synced through iCloud.
@@ -90,12 +69,6 @@ No login
 Coming soon
 
 [Explore Postfold](products/postfold.md) [postfold.space](https://postfold.space/)
-
-More apps and games on HugeTree
-
-HugeTree is my store of free apps and games, from handy tools like QR Scanner and Video To Photo to casual puzzle games such as Pixel Dunes and Block Puzzle Brick 1010.
-
-[Visit hugetree.store](https://hugetree.store/) [Apps](https://hugetree.store/apps) [Games](https://hugetree.store/games)
 
 Curious how these get shipped? I wrote about [publishing a landing page with a custom domain for your product](posts/publish-a-landing-page-with-a-custom-domain-for-your-product.md). Looking for libraries instead of apps? See my open-source [Flutter packages](packages.md).
 
@@ -372,68 +345,6 @@ Posts I wrote while building and shipping CompactKit:
 
 ---
 
-## Product: MacHub
-
-Source: https://huynq.dev/products/machub/
-
-# MacHub
-
-14 developer tools, one Mac app. Device logs, APK and AAB analysis, payload decoding, diffs, OCR, and git in a single toolbox.
-
-macOS 12+
-Apple Silicon & Intel
-Free
-No account
-
-[Visit machub.space](https://machub.space/) [Download for Mac](https://machub.space/download/)
-
-machub.space
-
-A preview of machub.space. Click it to open the live landing page.
-
-## What it is
-
-MacHub gathers the small tools mobile and web developers reach for every day into one fast desktop app. Fourteen tools sit in four groups in a single sidebar, and each one keeps its state while you switch, so you never lose your place.
-
-It is local-first: there is no account and no ads, and anonymous usage statistics are sent only if you opt in.
-
-## The toolbox
-
-- **Files & Paths**: Path Checker, File Utilities, and Dir Utilities to check paths, bookmark the files you edit often, and open workspace folders in Finder, VS Code, Cursor, Android Studio, Xcode, and more.
-- **Text & Data**: Payload Decoder, Data Format, Text Diff, and Base64 Image for tokens, JSON, XML, YAML, CSV, SQL, side-by-side diffs, and base64 images.
-- **Devices & Packages**: Device Logs, Package Analyzer, Project Analyzer, and AAB to APK for logs, APK/AAB/IPA inspection, codebase stats, and installable builds.
-- **Utilities**: Screenshot OCR, Custom Commands, and Git Clone for reading text off the screen, running saved shell commands, and cloning with the right account.
-
-## Highlights
-
-- **Android release workflow**: drop an `.aab` to inspect it, convert it to a universal APK with bundletool, sign it, and install it on a connected phone without leaving the app.
-- **Layered payload decoding**: unwraps JWT, JSON, URL encoding, hex, Gzip, and Base64 up to eight layers deep, then shows the result as a JSON tree.
-- **Live device logs**: `adb logcat`, `flutter logs`, and iOS syslog for devices and simulators, with level, package, and text filters.
-- **On-device OCR**: select any region of the screen and read its text with Apple Vision, then translate it into 15 languages if you want.
-- **Multi-account git clone**: matches the URL to the `Host` aliases in your `~/.ssh/config`, so `origin` uses the correct key from the start.
-- **Works with your toolchain**: finds `adb`, `flutter`, `bundletool`, `git`, `java`, and `xcrun` in the usual places, and shows an install hint when one is missing.
-
-## Who it's for
-
-- **Android and Flutter developers** who live in logcat, bundletool, and APK builds.
-- **Mobile and web developers** who decode tokens, format payloads, and diff responses all day.
-- **Anyone juggling several git accounts** on one Mac.
-
-## Privacy and install
-
-Bookmarks, saved commands, and history stay in your Mac's local preferences, and network requests such as translation happen only when you ask for them. MacHub launches tools like `adb`, `git`, and `bundletool`, so it runs outside the App Sandbox. That is why it ships as a signed, notarized DMG from its website instead of the Mac App Store. It runs on macOS 12 Monterey or later, on both Apple Silicon and Intel.
-
-## Links
-
-- **Website**: [machub.space](https://machub.space/)
-- **macOS DMG**: [Download for Mac](https://machub.space/download/)
-- **What's new**: [Changelog](https://machub.space/changelog/)
-- **Help**: [Support and FAQ](https://machub.space/support/)
-
-[← All indie products](../products.md)
-
----
-
 ## Product: NetShare
 
 Source: https://huynq.dev/products/netshare/
@@ -499,58 +410,6 @@ Posts I wrote while building and shipping NetShare:
 - **Source code**: [NetShareOSS/netshare](https://github.com/NetShareOSS/netshare)
 - **Updates**: [X](https://x.com/NetShareOSS) · [YouTube](https://www.youtube.com/@NetShareOSS)
 - **Help**: [Support](https://netfshare.site/support/)
-
-[← All indie products](../products.md)
-
----
-
-## Product: NitSearch
-
-Source: https://huynq.dev/products/nitsearch/
-
-# NitSearch
-
-Find in page, the VS Code way. Match case, whole word, a results list, and search history for every site.
-
-Chrome extension
-Free
-Keyboard-first
-No data collected
-
-[Add to Chrome](https://chromewebstore.google.com/detail/nitsearch/edipjijflaedhppheghdneaffbaeipdj) [Privacy policy](https://sites.google.com/view/nitsearch/nitsearchprivacy)
-
-NitSearch on the Chrome Web Store. Click it to open the listing.
-
-## What it is
-
-The browser's built-in find bar counts and highlights matches, but it is easy to lose track of where the next result is hiding. NitSearch swaps it for a find widget modeled on the one in VS Code. Press Alt+Shift+F on any page, start typing, and every match lights up, with the current one marked and a list of results you can jump between.
-
-## Highlights
-
-- **Highlight all matches**: every hit is marked, the current one stands out, and a live counter shows where you are.
-- **Match Case and Whole Word**: tell `Search` apart from `search`, and skip `searching` or `researchers` when you only want the word itself.
-- **Results list**: see each match with its surrounding text and jump straight to the one you need.
-- **Scrollbar markers**: spot where matches cluster on a long page before you scroll.
-- **Find in Selection**: select a paragraph and keep the search inside it.
-- **Search history per site**: press the up and down arrows to bring back recent queries for the website you are on, like in a code editor.
-
-## Screenshots
-
-## Who it's for
-
-- **Developers** digging through long docs, specs, and changelogs.
-- **Students and researchers** hunting for exact terms in long articles.
-- **Anyone** who wishes the browser's find bar worked like their code editor.
-
-## Privacy
-
-NitSearch runs only in the tab where you click its icon or press the shortcut, and it reads that page inside your browser to find matches. There are no analytics, ads, trackers, or remote servers, and it never loads remote code. Your preferences and recent queries stay in the browser's local extension storage and are deleted when you remove the extension.
-
-## Links
-
-- **Install**: [Chrome Web Store](https://chromewebstore.google.com/detail/nitsearch/edipjijflaedhppheghdneaffbaeipdj)
-- **Privacy**: [Privacy policy](https://sites.google.com/view/nitsearch/nitsearchprivacy)
-- **Say thanks**: [Buy me a coffee](https://buymeacoffee.com/huynguyennovem)
 
 [← All indie products](../products.md)
 
